@@ -1,0 +1,50 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\addtolength{\oddsidemargin}{-0.4in}
+\addtolength{\textwidth}{0.8in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+\urlstyle{same}
+
+%================ FILL THESE IN PER APPLICATION ================
+\newcommand{\Company}{[COMPANY]}
+\newcommand{\Role}{[ROLE TITLE]}
+\newcommand{\Recipient}{Hiring Manager}          % e.g. Priya Sharma
+\newcommand{\LetterDate}{\today}
+% One specific thing about the company/product that genuinely interests you:
+\newcommand{\CompanyHook}{[ONE SPECIFIC REASON, e.g. how \Company{} is using LLMs to ... ]}
+% The 1-2 skills from the JD you match best:
+\newcommand{\MatchedSkills}{[e.g. React, TypeScript and FastAPI]}
+%===============================================================
+
+\begin{document}
+
+\textbf{\Large Venkata Midhun Mareedu} \\
+Hyderabad, Telangana, India $|$ +91 6300399969 $|$
+\href{mailto:midhunmareedu@gmail.com}{midhunmareedu@gmail.com} \\
+\href{https://midhunmareedu.site?utm_source=cover}{midhunmareedu.site} $|$
+\href{http://github.com/venkatmidhunmareedu}{github.com/venkatmidhunmareedu} $|$
+\href{https://www.linkedin.com/in/midhunmareedu}{linkedin.com/in/midhunmareedu}
+
+\LetterDate
+
+Dear \Recipient,
+
+I am applying for the \Role{} position at \Company. I am a full stack engineer with over two years of professional experience, currently SDE-I at DeeptaAI, where I build AI-powered products with React, TypeScript and Python. \CompanyHook{} That is the kind of work I want to keep doing, and it is why this role stood out to me.
+
+The part of my work most relevant to this role is \MatchedSkills. At DeeptaAI I architected a Turborepo-based AI chatbot and form SDK that universities embed across platforms, and I built features for Archon, an autonomous AI VC analyst (deal scoring, memo approvals, email and Telegram deal intake, bring-your-own LLM keys). Earlier at Apxor I built a generative AI assistant that turns plain-English questions into ClickHouse SQL and charts, and I tuned a Next.js app's Lighthouse score from about 40 to 99. Outside work I ship my own tools: HireKit, an evidence-backed resume screening platform with a hard LLM spend cap, a RAG support chatbot with a Go backend, and a local AI PDF reader built on Electron and LanceDB.
+
+I work quickly with AI-assisted tooling such as Claude Code and Cursor, but I care just as much about the unglamorous parts: cost limits, logging, tests, deployment with Docker, and keeping the code readable for the next person. I would bring that same approach to \Company.
+
+I am available to join immediately and would welcome the chance to talk about how I can contribute. My resume is attached, and my projects are at \href{https://midhunmareedu.site?utm_source=cover}{midhunmareedu.site}. Thank you for your time and consideration.
+
+Sincerely, \\
+Venkata Midhun Mareedu
+
+\end{document}

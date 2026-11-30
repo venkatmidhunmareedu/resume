@@ -1,0 +1,245 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.6in}
+\addtolength{\topmargin}{-.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\normalsize
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1}
+  }
+}
+
+\newcommand{\summarySection}{
+  \small{
+    {\vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{0pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small\strut #1 & #2 \\
+    \end{tabular*}\vspace{0pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=0pt,partopsep=0pt,itemsep=0pt,parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    \textbf{\LARGE \scshape Venkata Midhun Mareedu} \\[3pt]
+    \small Full Stack \& Generative AI Engineer \\[2pt]
+    \small Hyderabad / Bhadradri Kothagudem, Telangana, India $|$ +91 6300399969 \\[2pt]
+    \small \href{mailto:midhunmareedu@gmail.com}{\underline{midhunmareedu@gmail.com}} $|$
+    \href{https://midhunmareedu.site?utm_source=cv}{\underline{midhunmareedu.site}} $|$
+    \href{http://github.com/venkatmidhunmareedu}{\underline{github.com/venkatmidhunmareedu}} $|$
+    \href{https://www.linkedin.com/in/midhunmareedu}{\underline{linkedin.com/in/midhunmareedu}} \\[3pt]
+\end{center}
+
+\section{Professional Summary}
+  \vspace{1pt}
+  \summarySection{Full Stack Developer with \textbf{2+ years of professional experience} (about 3.5 years including internships) building scalable web applications, and an aspiring AI Engineer focused on production-grade \textbf{Generative AI} products using \textbf{LLMs}, \textbf{RAG}, and prompt/context engineering. Comfortable across the stack: React/Next.js and TypeScript on the front end; Python (FastAPI), Node.js and Go on the back end; Docker and cloud VMs for delivery. Works AI-first with agentic tooling such as Claude Code and Cursor, and has shipped AI chatbots, analytics assistants and RAG tools to real users.}
+
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {SDE-I}{Aug 2025 -- Present}
+      {\href{https://www.deeptaai.com/}{\underline{DeeptaAI}}}{Hyderabad, India}
+      \resumeItemListStart
+        \resumeItem{Architected scalable AI Chatbot and Form SDKs using Turborepo for cross-platform university integration, with reusable LLM orchestration patterns.}
+        \resumeItem{Engineered academic infrastructure modules to manage complex program and course hierarchies.}
+        \resumeItem{Implemented secure multi-channel payment systems for self-funded and loan-based transactions.}
+        \resumeItem{Integrated multiple chart providers (Recharts and ECharts) into the analytics dashboard.}
+        \resumeItem{Built features for Archon, an autonomous AI VC analyst: founders portal, memo approvals, spreadsheet import, deal scoring, email deal inbox, Telegram deal chat, bring-your-own LLM keys, and portfolio reminders with LP newsletter drafts.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Associate SDE}{Jun 2025 -- Jul 2025}
+      {\href{https://www.apxor.com/}{\underline{Apxor}}}{Hyderabad, India}
+      \resumeItemListStart
+        \resumeItem{Converted from intern to full-time Associate SDE after the internship (see the internship role below for the work delivered).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Associate Software Developer Intern}{Dec 2024 -- Jun 2025}
+      {\href{https://www.apxor.com/}{\underline{Apxor}}}{Hyderabad, India}
+      \resumeItemListStart
+        \resumeItem{Built a Generative AI chatbot that translated natural language into ClickHouse SQL, enabling automated analytics and data visualization workflows.}
+        \resumeItem{Optimized web performance to 98\% via caching strategies, Lighthouse audits, and monitoring.}
+        \resumeItem{Led frontend development for high-traffic AI-assisted analytics platforms, optimizing performance and retention.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Full Stack Web Developer (Consultant)}{Feb 2024 -- Aug 2024}
+      {\href{https://www.incrivelsoft.com/}{\underline{IncrivelSoft, Inc}}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Co-led the frontend team in delivering responsive MERN stack interfaces and high-fidelity UI components.}
+        \resumeItem{Integrated complex UI with backend APIs to ensure reliable data flows and seamless end-to-end UX.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer Intern}{May 2023 -- Jul 2023}
+      {IncrivelSoft, Inc}{Remote}
+
+    \resumeSubheading
+      {Machine Learning Intern}{May 2023 -- Jun 2023}
+      {Codegnan}{}
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/hirekit}{HireKit}}} $|$ \emph{Python, FastAPI, PostgreSQL, React, Vite, Docker, Oracle Cloud, LLMs}}{}
+          \resumeItemListStart
+            \resumeItem{Built an \textbf{evidence-backed, anonymized resume screening} platform: every score cites a verified quote, and all LLM calls go through one gateway with token caps, logging, and a USD 8 spend limit.}
+            \resumeItem{Deployed the API, worker, and web app on a single Oracle Cloud VM using Docker, Caddy, and Compose.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/synapse}{Synapse}}} $|$ \emph{Electron.js, React, LanceDB, Ollama, Langchain.js, AI SDK}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a \textbf{local AI-enhanced PDF viewer} desktop application with LangChain.js and Vercel AI SDK.}
+            \resumeItem{Implemented inline question answering, semantic search, and context-aware page redirection.}
+            \resumeItem{Used LanceDB to store embeddings for low-latency retrieval and React PDF Viewer for core document interaction.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Support AI Chatbot} ({\underline{\href{https://github.com/venkatmidhunmareedu/botnq-chat-widget}{\textbf{widget}}}}, {\underline{\href{https://github.com/venkatmidhunmareedu/botnq-service}{\textbf{service}}}}) $|$ \emph{React, MongoDB, ChromaDB, AI SDK, Go}}{}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{RAG-driven support chatbot widget (NPM package) and Go server} with configurable prompts and pluggable tools.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/overmind}{Overmind}}} $|$ \emph{Skill.md, LaTeX}}{}
+          \resumeItemListStart
+            \resumeItem{LaTeX resume workflow for ATS-tuned, role-specific variants with reproducible PDF output.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/pocket}{Pocket}}} $|$ \emph{Kotlin, Android}}{}
+          \resumeItemListStart
+            \resumeItem{Expense tracker rebuilt from MyMoney through reverse engineering (Claude Code), adding UPI payment detection and an AI spending chat.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/realme-link-desktop}{Realme Link Desktop}}} $|$ \emph{Tauri, Rust, TypeScript}}{}
+          \resumeItemListStart
+            \resumeItem{Linux replacement for Realme Link built on a reverse-engineered Bluetooth protocol.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript, TypeScript, Go, Java; working knowledge of Kotlin and Rust} \\
+     \textbf{AI/ML}{: Generative AI, LLMs, RAG, Prompt Engineering, Context Engineering, LangChain.js, Vercel AI SDK, Ollama, Vector Databases, MCP (Servers \& Clients)} \\
+     \textbf{AI-Assisted Development}{: Claude Code (skills), Cursor, DeepSeek; reverse engineering (APK analysis, protocol analysis)} \\
+     \textbf{Frameworks \& Libraries}{: React.js, Next.js, Electron.js, Node.js, Express.js, FastAPI} \\
+     \textbf{UI, State \& Forms}{: Tailwind CSS, shadcn UI, Framer Motion, TanStack (Query, Router), Zustand, React Hook Form, Zod} \\
+     \textbf{Databases}{: MySQL, PostgreSQL, MongoDB, ClickHouse, VectorDB (ChromaDB, LanceDB)} \\
+     \textbf{Developer Tools}{: Turborepo, Vite, Docker, Kubernetes, Git, GitHub Actions, GitLab CI/CD, Vitest, Playwright} \\
+     \textbf{Cloud \& IaC}{: AWS (EC2), Google Cloud (Compute Engine), Oracle Cloud (Compute VMs), Terraform}
+    }}
+ \end{itemize}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {JNTU Gurajada Vizianagaram (JNTU-GV)}{Vizianagaram, Andhra Pradesh}
+      {Bachelor of Technology, Computer Science \& Engineering (CGPA 8.1/10)}{Jan. 2021 -- Apr. 2024}
+    \resumeSubheading
+      {Bhashyam College of Education}{}
+      {Intermediate, MPC (9.6/10)}{}
+    \resumeSubheading
+      {Bhashyam Blooms}{}
+      {Secondary School (432/500)}{}
+  \resumeSubHeadingListEnd
+
+\section{Highlights}
+    \resumeItemListStart
+      \resumeItem{Improved Next.js application performance with Lighthouse-driven tuning, raising the score from about 40 to 99.}
+      \resumeItem{Shipped LLM products end to end: natural-language-to-SQL analytics, RAG support chatbots, evidence-backed resume screening, and an autonomous VC analyst.}
+    \resumeItemListEnd
+
+\end{document}
