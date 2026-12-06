@@ -19,6 +19,10 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \input{glyphtounicode}
+\hypersetup{
+  pdftitle={Venkata Midhun Mareedu - Resume},
+  pdfauthor={Venkata Midhun Mareedu}
+}
 
 
 %----------FONT OPTIONS----------
@@ -56,7 +60,8 @@
 % Sections formatting
 \titleformat{\section}{
   \vspace{-4pt}\scshape\raggedright\normalsize
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+}{}{0em}{}[\color{black}\titlerule \vspace{-1pt}]
+\titlespacing*{\section}{0pt}{2.0ex}{1.6ex}
 
 % Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
@@ -120,40 +125,27 @@
 
 \begin{center}
     \textbf{\LARGE \scshape Venkata Midhun Mareedu} \\[3pt]
-    \small D.No: 3-24, Patwarigudem, Dammapeta, Bhadradri Kothagudem, Telangana, Pincode: 507306, India, +916300399969
-    \small \href{mailto:midhunmareedu@gmail.com}{\underline{midhunmareedu@gmail.com}} $|$ 
-    \href{https://midhunmareedu.site?utm_source=resume}{\underline{midhunmareedu.site}} $|$
-    \href{http://github.com/venkatmidhunmareedu}{\underline{github.com/venkatmidhunmareedu}} $|$
+    \small Hyderabad, Telangana, India $|$ +91 63003 99969 $|$
+    \href{mailto:midhunmareedu@gmail.com}{\underline{midhunmareedu@gmail.com}} \\[2pt]
+    \small \href{https://midhunmareedu.site?utm_source=resume}{\underline{midhunmareedu.site}} $|$
+    \href{https://github.com/venkatmidhunmareedu}{\underline{github.com/venkatmidhunmareedu}} $|$
     \href{https://www.linkedin.com/in/midhunmareedu}{\underline{linkedin.com/in/midhunmareedu}} \\[3pt]
 \end{center}
 
 % %-----------PROFESSIONAL SUMMARY-----------
 \section{Professional Summary}
   \vspace{1pt}
-  \summarySection{Full Stack Developer with \textbf{2+ years of experience} building scalable web applications and aspiring AI Engineer focused on production-grade \textbf{Generative AI} applications using \textbf{Large Language Models (LLMs)}, \textbf{RAG (Retrieval-Augmented Generation)}, and prompt engineering. Experienced in integrating AI systems into scalable products with \textbf{Next.js}, \textbf{FastAPI}, \textbf{Vercel AI SDK}, and modern AI toolchains.}
-%-----------EDUCATION-----------
-\section{Education}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {JNTU-GV}{Vijayanagaram, Andhra Pradesh}
-      {Bachelor of Technology, Computer Science \& Engineering}{Jan. 2021 -- April 2024}
-  \resumeSubHeadingListEnd
-
-
-  
-%
+  \summarySection{\textbf{Software engineer} building GenAI products, strongest on React/Next.js frontends, with backend work in Python/FastAPI and Go and LLM features (RAG, tool calling) via LangChain.js and Vercel AI SDK.}
 %-----------SKILLS-----------
 \section{Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, Java, JavaScript, Go} \\
-     \textbf{AI/ML}{: Generative AI, Large Language Models (LLMs), RAG, Prompt Engineering, Context Engineering, LangChain.js, Vercel AI SDK, Ollama, Vector Databases, MCP (Servers \& Clients)} \\
-     \textbf{Reverse Engineering \& Agents}{: REA, APK analysis, protocol reverse engineering, Claude Code (skills), Cursor, DeepSeek} \\
-     \textbf{Frameworks \& Libraries}{: React.js, Next.js, Electron.js, Node.js, Express.js, FastAPI} \\
-     \textbf{Developer Tools}{: Turborepo, Vite, Docker, Kubernetes, Git, GitHub Actions, GitLab CI/CD, Vitest, Playwright} \\
-     \textbf{Cloud \& IaC}{: AWS (EC2), Google Cloud (Compute Engine), Oracle Cloud (Compute VMs), Terraform, Kubernetes} \\
-     \textbf{UI, State \& Forms}{: Tailwind CSS, shadcn UI, Framer Motion, TanStack (Query, Router), Zustand, React Hook Form, Zod} \\
-     \textbf{Databases}{: MySQL, PostgreSQL, MongoDB, VectorDB (ChromaDB, LanceDB)}
+     \textbf{Languages}{: Python, JavaScript, TypeScript, Go} \\
+     \textbf{AI/LLM}{: RAG, Prompt \& Context Engineering, LangChain.js, Vercel AI SDK, MCP, Ollama, ChromaDB, LanceDB} \\
+     \textbf{Frontend}{: React.js, Next.js, Electron.js, Tailwind CSS, shadcn UI, TanStack (Query, Router), Zustand} \\
+     \textbf{Backend}{: Node.js, Express.js, FastAPI, REST APIs} \\
+     \textbf{Databases}{: PostgreSQL, MongoDB, ClickHouse, Supabase} \\
+     \textbf{DevOps \& Tools}{: Docker, Kubernetes, Terraform, GitLab CI/CD, GCP, Oracle Cloud, Turborepo, Vite, Git}
     }}
  \end{itemize}
 
@@ -165,30 +157,35 @@
 \section{Professional Experience}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {SDE-I}{Aug 2025 -- Present}
-      {\href{https://www.deeptaai.com/}{\underline{DeeptaAI}}}{Hyderabad, India}
+      {SDE-I}{08/2025 -- Present}
+      {\href{https://deeptaai.com/}{\underline{DeeptaAI}} (formerly part of Apxor)}{Hyderabad, India}
       \resumeItemListStart
-        \resumeItem{Architected scalable AI Chatbot and Form SDKs using Turborepo for cross-platform university integration with reusable LLM orchestration patterns.}
-        \resumeItem{Engineered academic infrastructure modules to manage complex program and course hierarchies.}
-        \resumeItem{Implemented secure multi-channel payment systems for self-funded and loan-based transactions.}
-        \resumeItem{Integrated multiple chart providers (Recharts and ECharts) into the analytics dashboard.}
+        \resumeItem{Developed frontend modules for a university Admissions Management System (AMS) serving 3 universities and \textbf{$\sim$15K students} at peak admission season, in a 20-member cross-functional team.}
+        \resumeItem{Implemented program/course/specialization modules and frontend for a \textbf{config-driven form builder}; counsellors publish multi-stage intake forms as embeddable scripts that update live on university sites without redeploys.}
+        \resumeItem{Shipped the \textbf{student-portal fee payment UI}: outstanding dues per semester, self-pay via Razorpay and Easebuzz, loans via Fibe and Avanse, and an offline (UPI/desk) payment review screen that replaced financial officers' spreadsheet tracking.}
+        \resumeItem{Unified ECharts and Recharts (shadcn) behind one \textbf{composable chart component layer} for the analytics dashboard product, so developers add charts with no library-specific setup.}
+        \resumeItem{Redesigned the UI/UX of \textbf{Archon}, a client's AI VC-analyst platform (client praised it as clean and user-friendly); built an email deal inbox, a Telegram bot turning pitches into AI memos and founder questions, and a founders portal.}
+        \resumeItem{Automated Archon's delivery with GitLab CI/CD (test, build, push images to GCP's registry) and deployed it with Docker Compose on a Terraform-managed GCP VM.}
       \resumeItemListEnd
 
+    \vspace{3pt}
     \resumeSubheading
-      {Associate SDE}{Dec 2024 -- July 2025}
+      {Associate SDE (converted from SDE Intern)}{12/2024 -- 07/2025}
       {\href{https://www.apxor.com/}{\underline{Apxor}}}{Hyderabad, India}
       \resumeItemListStart
-        \resumeItem{Built a Generative AI chatbot that translated natural language into ClickHouse SQL, enabling automated analytics and data visualization workflows.}
-        \resumeItem{Optimized web performance to 98\% via caching strategies, Lighthouse audits, and monitoring.}
-        \resumeItem{Led frontend development for high-traffic AI-assisted analytics platforms, optimizing performance and retention.}
+        \resumeItem{Solo-built an AI analytics prototype (React + FastAPI) turning natural-language questions into ClickHouse SQL and auto-picked charts via LLM tool calling; \textbf{$\sim$9/10 queries correct}, demoed to CEO, concept adopted in new dashboard.}
+        \resumeItem{Raised Lighthouse performance from \textbf{$\sim$30 to 98} for SEO on a Next.js Q\&A platform for students via SSR, code splitting, lazy loading, and image optimization, alongside 2 frontend developers.}
+        \resumeItem{Owned the entire React frontend of LoanVerse, replacing paper and spreadsheet loan workflows for \textbf{$\sim$100 staff} at 2 universities: Fibe and Avanse applications in one place, role-based access, analytics, and Excel export.}
       \resumeItemListEnd
 
+    \vspace{3pt}
     \resumeSubheading
-      {Full Stack Web Developer}{Feb 2024 -- Aug 2024}
-      {\href{https://www.incrivelsoft.com/}{\underline{IncrivelSoft, Inc}}}{Hyderabad, India}
+      {Full Stack Web Developer (Consultant)}{02/2024 -- 08/2024}
+      {IncrivelSoft, Inc}{Hyderabad, India}
       \resumeItemListStart
-        \resumeItem{Co-led the frontend team in delivering responsive MERN stack interfaces and high-fidelity UI components.}
-        \resumeItem{Integrated complex UI with backend APIs to ensure reliable data flows and seamless end-to-end UX.}
+        \resumeItem{Co-led 3 interns across the React frontend and Node.js backend of a hospital \textbf{front-desk platform}: split tasks, unblocked and mentored them, and reported progress to the scrum master.}
+        \resumeItem{Integrated Twilio to unify patient and doctor WhatsApp and SMS messages into one in-app inbox, and prototyped automated appointment-reminder calls for the client demo.}
+        \resumeItem{Developed appointment booking, calendar scheduling, and notifications on the MERN stack.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
   
@@ -196,41 +193,36 @@
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{Archon} (DeeptaAI) $|$ \emph{Python, FastAPI, Supabase, React, Vite, TanStack Query, Expo, Docker, Terraform}}{}
+          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/hirekit}{HireKit}}} ({\underline{\href{https://hirekit.run.place}{\textbf{live}}}}) $|$ \emph{Python, FastAPI, PostgreSQL, React, Vite, Docker, Oracle Cloud, LLMs}}{}
           \resumeItemListStart
-            \resumeItem{Built features for an \textbf{autonomous AI VC analyst}: founders portal, memo approvals, spreadsheet import, deal scoring.}
-            \resumeItem{Added email deal inbox, Telegram deal chat, bring-your-own LLM keys, and portfolio reminders with LP newsletter drafts.}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/hirekit}{HireKit}}} $|$ \emph{Python, FastAPI, PostgreSQL, React, Vite, Docker, Oracle Cloud, LLMs}}{}
-          \resumeItemListStart
-            \resumeItem{Built an \textbf{evidence-backed, anonymized resume screening} platform: every score cites a verified quote, and all LLM calls go through one gateway with token caps, logging, and a USD 8 spend limit.}
+            \resumeItem{Designed an evidence-backed, anonymized resume screening platform: every score cites a verified quote, and all LLM calls go through one gateway with token caps, logging, and a USD 8 spend limit.}
             \resumeItem{Deployed the API, worker, and web app on a single Oracle Cloud VM using Docker, Caddy, and Compose.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/synapse}{Synapse}}} $|$ \emph{Electron.js, React, LanceDB, Ollama, Langchain.js, AI SDK}}{}
+          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/synapse}{Synapse}}} $|$ \emph{Electron.js, React, LanceDB, Ollama, LangChain.js, Vercel AI SDK}}{}
           \resumeItemListStart
-            \resumeItem{Developed a \textbf{local AI-enhanced PDF viewer} desktop application with LangChain.js and Vercel AI SDK.}
-            \resumeItem{Implemented built-in AI features including inline question answering, semantic search, and context-aware page redirection.}
-            \resumeItem{Used LanceDB to store embeddings for low-latency retrieval and React PDF Viewer for core document interaction workflows.}
+            \resumeItem{Created a local, privacy-first AI PDF viewer (Electron) using LangChain.js and Vercel AI SDK, with LLMs running on-device via Ollama.}
+            \resumeItem{Added inline Q\&A, semantic search, and context-aware page navigation over embeddings stored in LanceDB.}
           \resumeItemListEnd
         \resumeProjectHeading
-          {\textbf{Support AI Chatbot} ({\underline{\href{https://github.com/venkatmidhunmareedu/botnq-chat-widget}{\textbf{widget}}}}, {\underline{\href{https://github.com/venkatmidhunmareedu/botnq-service}{\textbf{service}}}}) $|$ \emph{React, MongoDB, ChromaDB, AI SDK, Go lang}}{}
+          {\textbf{Support AI Chatbot} ({\underline{\href{https://github.com/venkatmidhunmareedu/botnq-chat-widget}{\textbf{widget}}}}, {\underline{\href{https://github.com/venkatmidhunmareedu/botnq-service}{\textbf{service}}}}) $|$ \emph{React, MongoDB, ChromaDB, Vercel AI SDK, Go}}{}
           \resumeItemListStart
-            \resumeItem{Built a \textbf{RAG-driven support chatbot widget (NPM package) + server (Golang)}  with configurable prompts and pluggable tools.}
-          \resumeItemListEnd
-        \resumeProjectHeading
-          {\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/overmind}{Overmind}}} $|$ \emph{Skill.md, LaTex}}{}
-          \resumeItemListStart
-            \resumeItem{LaTeX resume workflow for ATS-tuned, role-specific variants with reproducible PDF output.}
+            \resumeItem{Open-sourced a RAG-driven support chatbot: an embeddable widget (script tag or NPM package) and a Go server with configurable prompts and pluggable tools; introduced it to client university websites at DeeptaAI.}
           \resumeItemListEnd
 
-      \item\small\textbf{Reverse Engineering Projects} (REA, Claude Code)
+      \item\small\textbf{Other Projects} (built with Claude Code and the \emph{Reverse Engineer Anything (REA)} skill)
           \resumeItemListStart
-            \resumeItem{\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/pocket}{Pocket}}} (\emph{Kotlin, Android}): Expense tracker rebuilt from MyMoney, adding UPI payment detection and an AI spending chat.}
+            \resumeItem{\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/pocket}{Pocket}}} (\emph{Kotlin, Android}): Expense tracker with automatic UPI payment detection and an AI spending-insights chat.}
             \resumeItem{\textbf{\underline{\href{https://github.com/venkatmidhunmareedu/realme-link-desktop}{Realme Link Desktop}}} (\emph{Tauri, Rust, TypeScript}): Linux Realme Link replacement using a reverse-engineered BT protocol.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {JNTU-GV}{Vizianagaram, Andhra Pradesh}
+      {Bachelor of Technology, Computer Science \& Engineering --- CGPA: 8.1/10}{01/2021 -- 04/2024}
+  \resumeSubHeadingListEnd
 
 \end{document}
